@@ -1,0 +1,32 @@
+# Laravel Backend
+/ewallet-backend/vendor/
+/ewallet-backend/.env
+/ewallet-backend/.env.backup
+/ewallet-backend/node_modules/
+/ewallet-backend/public/hot
+/ewallet-backend/public/storage
+/ewallet-backend/storage/*.key
+/ewallet-backend/storage/logs/*.log
+/ewallet-backend/storage/framework/cache/data/*
+!/ewallet-backend/storage/framework/cache/data/.gitignore
+/ewallet-backend/storage/framework/sessions/*
+/ewallet-backend/storage/framework/views/*
+/ewallet-backend/bootstrap/cache/*.php
+
+# Flutter App
+/ewallet_app/.dart_tool/
+/ewallet_app/build/
+/ewallet_app/.flutter-plugins
+/ewallet_app/.flutter-plugins-dependencies
+/ewallet_app/.packages
+/ewallet_app/android/.gradle/
+/ewallet_app/android/local.properties
+/ewallet_app/ios/Pods/
+/ewallet_app/windows/flutter/ephemeral/
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
